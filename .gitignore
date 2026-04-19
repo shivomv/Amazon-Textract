@@ -1,0 +1,83 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# AWS Credentials
+aws_credentials
+.aws/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Images (input/output folders)
+input_images/
+images/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.pdf
+!.gitkeep
+
+# Output results (keep structure only)
+output_json/*.json
+merged_image.jpg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temp files
+*.tmp
+temp/
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+logs/
